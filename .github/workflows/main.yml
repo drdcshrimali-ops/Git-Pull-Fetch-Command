@@ -1,0 +1,13 @@
+name: Dinesh 
+
+on:
+  push:
+    branches: [ main ]
+
+jobs:
+  demo:
+    run-on: abuntu-latest
+
+    steps:
+      - name: Greetings
+        echo : "Hello, How are you"
